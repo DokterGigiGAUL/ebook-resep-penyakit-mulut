@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>drg. Agam, Sp.PM - Spesialis Penyakit Mulut</title>
+  <meta name="description" content="Microsite resmi drg. Agam Ferry Erwana, Sp.PM. Spesialis Penyakit Mulut di Kuningan & Cirebon.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="canonical" href="https://doktergigigaul.github.io/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="drg. Agam F. Erwana, Sp.PM - Spesialis Penyakit Mulut">
+  <meta property="og:description" content="Dokter Gigi Spesialis Penyakit Mulut melayani konsultasi offline dan online di Kuningan & Cirebon.">
+  <meta property="og:image" content="https://doktergigigaul.github.io/assets/IMG_2279.png">
+  <meta property="og:url" content="https://doktergigigaul.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              green: '#16a34a',
+              dark: '#111827',
+              light: '#f9fafb',
+              accent: '#f59e0b',
+              gray: '#e5e7eb',
+              primary: '#93c5fd',
+            }
+          },
+          fontSize: {
+            'hero': ['1.75rem', { lineHeight: '1.25', fontWeight: '800' }],
+            'title': ['1.5rem', { lineHeight: '1.3', fontWeight: '700' }],
+            'header': ['1.25rem', { lineHeight: '1.4', fontWeight: '800' }],
+          },
+          animation: {
+            'fade-up': 'fadeUp 0.7s ease-out both',
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: 0, transform: 'translateY(16px)' },
+              '100%': { opacity: 1, transform: 'translateY(0)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom style untuk hal yang tidak bisa pure utility -->
+  <style>
+    html, body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+    .delay-1 { animation-delay: .1s; }
+    .delay-2 { animation-delay: .2s; }
+    .delay-3 { animation-delay: .3s; }
+    .delay-4 { animation-delay: .4s; }
+
+    /* Testimonial slider track */
+    .testimonial-track {
+      display: flex;
+      transition: transform 0.5s ease;
+    }
+    .testimonial-slide { min-width: 100%; }
+
+    /* Horizontal scroll ebook */
+    .h-scroll::-webkit-scrollbar { height: 6px; }
+    .h-scroll::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 9999px; }
+  </style>
+
+  <script src="script.js" defer></script>
+
+  <!-- SCHEMA MARKUP (tidak diubah) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Physician",
+        "@id": "https://doktergigigaul.github.io/#doktergigi",
+        "name": "drg. Agam Ferry Erwana, Sp.PM",
+        "alternateName": "drg. Agam F. Erwana, Sp.PM",
+        "description": "Dokter Gigi Spesialis Penyakit Mulut dengan pengalaman 9+ tahun, menangani manifestasi oral penyakit sistemik, lesi pre-kanker dan kanker mulut, sariawan kronis, serta manifestasi pasca kemoterapi dan radioterapi.",
+        "url": "https://doktergigigaul.github.io/index.html",
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://doktergigigaul.github.io/#doktergigi-photo",
+          "url": "https://doktergigigaul.github.io/assets/drg-agam-sppm-avatar.jpg",
+          "width": 200,
+          "height": 200,
+          "caption": "drg. Agam Ferry Erwana, Sp.PM - Spesialis Penyakit Mulut"
+        },
+        "medicalSpecialty": "https://schema.org/Dentistry",
+        "knowsLanguage": ["id", "en"],
+        "jobTitle": "Dokter Gigi Spesialis Penyakit Mulut",
+        "worksFor": [
+          { "@id": "https://doktergigigaul.github.io/#rs-juanda-kuningan" },
+          { "@id": "https://doktergigigaul.github.io/#rs-mitra-plumbon-cirebon" }
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kabupaten Kuningan",
+          "addressRegion": "Jawa Barat",
+          "addressCountry": "ID"
+        },
+        "telephone": "+6287897772642",
+        "email": "doktergigigaul@gmail.com",
+        "sameAs": [
+          "https://youtube.com/doktergigigaul",
+          "https://maps.app.goo.gl/yjUvJ2StwFn9ZNwMA?g_st=ic",
+          "https://maps.app.goo.gl/xpnJq6q2LDgu99UE6?g_st=ic",
+          "https://mitraplumbon.com/en/doctors",
+          "https://www.rumahsakitjuanda.com"
+        ],
+        "availableService": [
+          { "@type": "MedicalProcedure", "name": "Penanganan Manifestasi Oral Penyakit Sistemik", "description": "Penanganan kelainan mulut akibat penyakit sistemik seperti diabetes, termasuk mulut kering, bau mulut, dan benjolan tidak jelas.", "url": "https://doktergigigaul.github.io/layanan/manifestasi-sistemik.html" },
+          { "@type": "MedicalProcedure", "name": "Deteksi Lesi Pre-Kanker dan Kanker Mulut", "description": "Skrining kelainan berpotensi keganasan di rongga mulut dan pemeriksaan sariawan yang dicurigai sebagai kanker mulut.", "url": "https://doktergigigaul.github.io/layanan/deteksi-dini-pre-kanker.html" },
+          { "@type": "MedicalProcedure", "name": "Penanganan Sariawan Kronis dan Tak Membaik", "description": "Penanganan sariawan berulang, luka pada lidah, gusi, dan pipi yang tidak hilang berminggu-minggu atau berbulan-bulan.", "url": "https://doktergigigaul.github.io/layanan/sariawan-kronis-berulang.html" },
+          { "@type": "MedicalProcedure", "name": "Manajemen Manifestasi Pasca Kemoterapi dan Radioterapi", "description": "Persiapan dan perawatan kesehatan mulut sebelum, saat, dan setelah terapi kanker untuk mencegah komplikasi di rongga mulut.", "url": "https://doktergigigaul.github.io/layanan/komplikasi-kemo-radio-terapi.html" }
+        ]
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": "https://doktergigigaul.github.io/#rs-juanda-kuningan",
+        "name": "RS Juanda Kuningan - Poli Spesialis Penyakit Mulut",
+        "description": "Praktik Dokter Gigi Spesialis Penyakit Mulut di RS Juanda Kuningan.",
+        "url": "https://doktergigigaul.github.io/index.html#konsultasi",
+        "image": "https://rumahsakitjuanda.com/images/juanda/frontjuanda.jpg",
+        "telephone": "+62-811-1111-2207",
+        "medicalSpecialty": "https://schema.org/Dentistry",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Ir. H. Juanda No.207, Purwawinangun",
+          "addressLocality": "Kuningan",
+          "addressRegion": "Jawa Barat",
+          "postalCode": "45511",
+          "addressCountry": "ID"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": -6.9758, "longitude": 108.4839 },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "07:00", "closes": "10:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "14:00", "closes": "18:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday", "Thursday", "Friday", "Saturday"], "opens": "07:00", "closes": "14:00" }
+        ],
+        "physician": { "@id": "https://doktergigigaul.github.io/#doktergigi" },
+        "parentOrganization": { "@type": "Hospital", "name": "RS Juanda Kuningan" }
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": "https://doktergigigaul.github.io/#rs-mitra-plumbon-cirebon",
+        "name": "RS Mitra Plumbon Cirebon - Poli Spesialis Penyakit Mulut",
+        "description": "Praktik Dokter Gigi Spesialis Penyakit Mulut di RS Mitra Plumbon Cirebon.",
+        "url": "https://doktergigigaul.github.io/index.html#konsultasi",
+        "telephone": "+62-888-2268-222",
+        "medicalSpecialty": "https://schema.org/Dentistry",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Raya Plumbon - Palimanan No.11, Gombang, Kec. Plumbon",
+          "addressLocality": "Cirebon",
+          "addressRegion": "Jawa Barat",
+          "postalCode": "45155",
+          "addressCountry": "ID"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": -6.7059, "longitude": 108.4897 },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "17:00", "closes": "19:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "17:00", "closes": "19:00" }
+        ],
+        "physician": { "@id": "https://doktergigigaul.github.io/#doktergigi" },
+        "parentOrganization": { "@type": "Hospital", "name": "RS Mitra Plumbon" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://doktergigigaul.github.io/#website",
+        "url": "https://doktergigigaul.github.io/index.html",
+        "name": "dokter.mulut - drg. Agam Ferry Erwana, Sp.PM",
+        "description": "Microsite resmi drg. Agam Ferry Erwana, Sp.PM. Spesialis Penyakit Mulut di Kuningan & Cirebon.",
+        "inLanguage": "id-ID",
+        "publisher": { "@id": "https://doktergigigaul.github.io/#doktergigi" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://doktergigigaul.github.io/index.html#webpage",
+        "url": "https://doktergigigaul.github.io/index.html",
+        "name": "drg. Agam, Sp.PM - Spesialis Penyakit Mulut",
+        "description": "Microsite resmi drg. Agam Ferry Erwana, Sp.PM. Spesialis Penyakit Mulut di Kuningan & Cirebon.",
+        "inLanguage": "id-ID",
+        "isPartOf": { "@id": "https://doktergigigaul.github.io/#website" },
+        "about": { "@id": "https://doktergigigaul.github.io/#doktergigi" },
+        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://doktergigigaul.github.io/assets/IMG_2279.png" }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="font-inter bg-white text-gray-900">
+
+<div class="app-container mx-auto max-w-4xl relative pb-24">
+
+  <!-- ================= HEADER ================= -->
+  <header class="sticky top-0 z-40 flex items-center justify-between px-4 py-3 bg-white border-b border-gray-100">
+    <div>
+      <h1 class="text-xl font-extrabold tracking-tight">
+        <i class="fa-solid fa-user-doctor text-brand-green"></i> dokter.mulut
+      </h1>
+    </div>
+    <button class="text-xl text-gray-700" aria-label="Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="hero" class="bg-white">
+    <div class="px-4 pt-0 pb-10">
+      <div class="flex flex-col md:flex-row md:items-center gap-6 animate-fade-up delay-1">
+        <!-- Text -->
+        <div class="flex-1">
+          <div class="text-sm font-semibold text-brand-green uppercase tracking-wide mb-2">
+            Spesialis Penyakit Mulut
+          </div>
+          <h2 class="text-hero text-gray-900 mb-3">
+            Sariawan tak kunjung sembuh? Lelah mencari tahu penyebab dan obat yang tepat?
+          </h2>
+          <p class="text-gray-600 leading-relaxed mb-5">
+            Keluhan di mulut yang tak kunjung membaik sering kali berkaitan dengan kondisi kesehatan tubuh atau sistem imun Anda. Cari tahu kemungkinannya dan dapatkan panduan perawatan yang tepat dan aman bersama Dokter Gigi Spesialis Penyakit Mulut.
+          </p>
+
+          <div class="flex flex-wrap gap-3 mb-4">
+            <a href="#konsultasi" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-green text-white font-semibold hover:bg-green-700 transition">
+              Konsultasi <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#layanan" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-gray-300 text-gray-800 font-semibold hover:bg-gray-50 transition">
+              Lihat Layanan <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="inline-flex items-center gap-2 text-sm text-gray-600">
+            <span class="w-2 h-2 rounded-full bg-brand-green"></span>
+            <span>9+ Tahun Pengalaman Spesialis</span>
+          </div>
+        </div>
+
+        <!-- Image -->
+        <div class="relative flex-1">
+          <img src="assets/IMG_2279.png" alt="drg. Agam Ferry Erwana" class="w-full rounded-2xl shadow-lg object-cover">
+          <div class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-md p-3 border border-gray-100">
+            <div class="text-xs text-brand-green font-semibold">Dokter mulut</div>
+            <div class="text-sm font-bold text-gray-900 flex items-center gap-1">
+              drg. Agam F. Erwana, Sp.PM.
+              <i class="fa-solid fa-circle-check text-blue-500"></i>
+            </div>
+            <div class="text-xs text-gray-500">Dokter Gigi Spesialis Penyakit Mulut</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LAYANAN ================= -->
+  <section id="layanan" class="bg-gray-50">
+    <div class="px-4 py-12 animate-fade-up delay-2">
+      <div class="text-xs font-semibold text-brand-green uppercase tracking-wide mb-2">Layanan Praktik</div>
+      <h2 class="text-title text-gray-900 mb-3">Keluhanmu perlu mendapat <span class="text-brand-green">kejelasan</span></h2>
+      <p class="text-gray-600 mb-6 leading-relaxed">
+        Setiap keluhan memiliki latar belakang yang berbeda. Pemeriksaan yang tepat membantu menentukan langkah yang sesuai dengan kondisi masing-masing pasien.
+      </p>
+
+      <div class="space-y-3">
+        <!-- Card 1 -->
+        <a href="layanan/manifestasi-sistemik.html" class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition border border-gray-100">
+          <div class="shrink-0 w-12 h-12 rounded-lg bg-brand-green/10 text-brand-green flex items-center justify-center text-xl">
+            <i class="fa-solid fa-lungs"></i>
+          </div>
+          <div class="flex-1">
+            <h3 class="font-bold text-gray-900 mb-1">Manifestasi Oral Penyakit Sistemik/ Kronis</h3>
+            <p class="text-sm text-gray-600">Penanganan kelainan mulut akibat penyakit sistemik (cth.diabetes), seperti mulut kering, bau mulut atau benjolan gak jelas</p>
+          </div>
+          <i class="fa-solid fa-chevron-right text-gray-400"></i>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="layanan/deteksi-dini-pre-kanker.html" class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition border border-gray-100">
+          <div class="shrink-0 w-12 h-12 rounded-lg bg-brand-green/10 text-brand-green flex items-center justify-center text-xl">
+            <i class="fa-solid fa-ribbon"></i>
+          </div>
+          <div class="flex-1">
+            <h3 class="font-bold text-gray-900 mb-1">Deteksi Lesi Pre-Kanker & Kanker Mulut</h3>
+            <p class="text-sm text-gray-600">Skrining kelainan berpotensi keganasan di rongga mulut, atau pemeriksaan sariawan yang dicurigai sebagai kanker mulut.</p>
+          </div>
+          <i class="fa-solid fa-chevron-right text-gray-400"></i>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="layanan/sariawan-kronis-berulang.html" class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition border border-gray-100">
+          <div class="shrink-0 w-12 h-12 rounded-lg bg-brand-green/10 text-brand-green flex items-center justify-center text-xl">
+            <i class="fa-solid fa-virus"></i>
+          </div>
+          <div class="flex-1">
+            <h3 class="font-bold text-gray-900 mb-1">Sariawan Berulang/ Lama Tidak Sembuh</h3>
+            <p class="text-sm text-gray-600">Sariawan berulang, luka pada lidah, gusi, dan pipi, yang gak hilang bermingu-minggu atau berbulan-bulan!</p>
+          </div>
+          <i class="fa-solid fa-chevron-right text-gray-400"></i>
+        </a>
+
+        <!-- Card 4 -->
+        <a href="layanan/komplikasi-kemo-radio-terapi.html" class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition border border-gray-100">
+          <div class="shrink-0 w-12 h-12 rounded-lg bg-brand-green/10 text-brand-green flex items-center justify-center text-xl">
+            <i class="fa-solid fa-syringe"></i>
+          </div>
+          <div class="flex-1">
+            <h3 class="font-bold text-gray-900 mb-1">Masalah Mulut Pasien Kemo & Radioterapi</h3>
+            <p class="text-sm text-gray-600">Ketahui kesehatan mulut sebelum, saat dan setelah terapi kanker, untuk antisipasi kondisi penambah derita di rongga mulut.</p>
+          </div>
+          <i class="fa-solid fa-chevron-right text-gray-400"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONI ================= -->
+  <section id="testimoni" class="bg-gray-900 text-white">
+    <div class="px-4 py-12 animate-fade-up delay-4">
+      <div class="text-xs font-semibold text-brand-accent uppercase tracking-wide mb-2">Testimoni pasien</div>
+      <h2 class="text-title mb-6">Bukan hanya cerita, tapi <span class="text-brand-accent">manfaat yang nyata.</span></h2>
+
+      <!-- Slider -->
+      <div class="overflow-hidden" id="testimonialSlider">
+        <div class="testimonial-track" id="testimonialTrack">
+
+          <!-- Slide 1 -->
+          <div class="testimonial-slide px-1">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+              <div class="flex gap-1 text-brand-accent mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-gray-200 leading-relaxed mb-4">"Awalnya sulit mencari dokter gigi spesialis penyakit mulut di daerah saya. Konsultasi online sangat membantu sekali untuk mengatasi permasalahan kesehatan mulut yang ada."</p>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-green flex items-center justify-center font-bold">G</div>
+                <div class="text-sm">
+                  <strong>Gusmiyani</strong><br>
+                  <span class="text-gray-400">Brebes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide px-1">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+              <div class="flex gap-1 text-brand-accent mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-gray-200 leading-relaxed mb-4">"Sariawan saya tidak kunjung sembuh lebih dari sebulan. Setelah konsultasi, dijelaskan dengan detail kemungkinan penyebabnya dan alhamdulillah sekarang sudah membaik."</p>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-green flex items-center justify-center font-bold">A</div>
+                <div class="text-sm">
+                  <strong>Ahmad</strong><br>
+                  <span class="text-gray-400">Cirebon</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide px-1">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+              <div class="flex gap-1 text-brand-accent mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-gray-200 leading-relaxed mb-4">"Pelayanan dokternya sangat ramah. Akhirnya saya mengetahui kalau ternyata kondisi mulut saya berkaitan dengan penyakit diabetes yang sedang saya alami. Sangat informatif."</p>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-green flex items-center justify-center font-bold">S</div>
+                <div class="text-sm">
+                  <strong>Siti</strong><br>
+                  <span class="text-gray-400">Kuningan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="testimonial-slide px-1">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+              <div class="flex gap-1 text-brand-accent mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-gray-200 leading-relaxed mb-4">"Sudah 2 bulan lidah saya terasa perih dan ada bercak putih yang tidak hilang. Dokter Agam menjelaskan segalanya dengan detail. Sekarang saya merasa jauh lebih tenang karena tahu jelas kondisi saya dan perawatannya."</p>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-green flex items-center justify-center font-bold">R</div>
+                <div class="text-sm">
+                  <strong>Rina</strong><br>
+                  <span class="text-gray-400">Indramayu</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="testimonial-slide px-1">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+              <div class="flex gap-1 text-brand-accent mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-gray-200 leading-relaxed mb-4">"Ibu saya sedang menjalani kemoterapi dan mulutnya sering sariawan sampai sulit makan. Konsultasi dengan drg. Agam memberikan panduan perawatan mulut yang sangat membantu, sekarang ibu saya jauh lebih nyaman dan nafsu makannya kembali."</p>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-green flex items-center justify-center font-bold">D</div>
+                <div class="text-sm">
+                  <strong>Dedi</strong><br>
+                  <span class="text-gray-400">Tegal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 6 -->
+          <div class="testimonial-slide px-1">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+              <div class="flex gap-1 text-brand-accent mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-gray-200 leading-relaxed mb-4">"Sejak didiagnosis diabetes, mulut saya sering kering dan bau. Setelah konsultasi, saya mendapat penjelasan bahwa keluhan ini berkaitan dengan kondisi gula darah. Perawatan yang diberikan sangat membantu dan edukasinya mudah dipahami."</p>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-green flex items-center justify-center font-bold">Y</div>
+                <div class="text-sm">
+                  <strong>Yusuf</strong><br>
+                  <span class="text-gray-400">Majalengka</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- Dots -->
+        <div class="flex justify-center gap-2 mt-5" id="testimonialDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KONSULTASI / LOKASI ================= -->
+  <section id="konsultasi" class="bg-gray-50">
+    <div class="px-4 py-12 animate-fade-up delay-2">
+      <div class="text-xs font-semibold text-brand-green uppercase tracking-wide mb-2">Lokasi Praktik</div>
+      <h2 class="text-title text-gray-900 mb-2">Mau konsultasi di <span class="text-brand-green">Kuningan atau Cirebon?</span></h2>
+      <p class="text-gray-600 mb-6">Pilih rumah sakit terdekat untuk melihat jadwal poli dan membuat janji.</p>
+
+      <div class="space-y-6">
+
+        <!-- KARTU 1: RS Juanda Kuningan -->
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+          <div class="relative">
+            <img src="assets/rs-juanda-agam-sppm.jpeg" alt="RS Juanda Kuningan" class="w-full h-48 object-cover">
+            <div class="absolute top-3 left-3 bg-white/90 text-xs font-semibold px-3 py-1 rounded-full text-gray-800">
+              BPJS • Asuransi • Umum
+            </div>
+          </div>
+          <div id="rs-juanda-kuningan" class="p-5">
+            <h3 class="text-lg font-bold text-gray-900 mb-3">RS Juanda Kuningan</h3>
+
+            <div class="space-y-3 mb-4">
+              <div class="flex gap-3">
+                <i class="fas fa-map-marker-alt text-brand-green mt-1"></i>
+                <div class="text-sm text-gray-600">
+                  Jl. Ir. H. Juanda No.207, Purwawinangun, Kec. Kuningan, Kab. Kuningan, Jawa Barat 45511
+                  <a href="https://maps.google.com/?q=RS+Juanda+Kuningan" target="_blank" class="text-brand-green font-semibold ml-1 hover:underline">
+                    Lihat Peta <i class="fas fa-external-link-alt text-xs"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-3 text-sm">
+                <a href="https://wa.me/6281111112207" target="_blank" class="inline-flex items-center gap-1 text-brand-green hover:underline">
+                  <i class="fab fa-whatsapp"></i> 0811-1111-2207
+                </a>
+                <a href="https://rumahsakitjuanda.com" target="_blank" class="inline-flex items-center gap-1 text-brand-green hover:underline">
+                  <i class="fas fa-globe"></i> Website
+                </a>
+              </div>
+            </div>
+
+            <!-- Jadwal -->
+            <div class="bg-gray-50 rounded-xl p-4 mb-4 border border-gray-100">
+              <div class="text-xs font-bold text-gray-700 mb-3 flex items-center gap-2">
+                <i class="far fa-clock"></i> JADWAL PRAKTIK
+              </div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-sm font-semibold text-gray-800">Senin - Selasa</span>
+                <div class="flex gap-2 flex-wrap justify-end">
+                  <span class="text-xs bg-white border border-gray-200 rounded-full px-3 py-1 text-gray-700">07.00 - 10.00</span>
+                  <span class="text-xs bg-white border border-gray-200 rounded-full px-3 py-1 text-gray-700">14.00 - 18.00</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-800">Rabu - Sabtu</span>
+                <div class="flex gap-2">
+                  <span class="text-xs bg-white border border-gray-200 rounded-full px-3 py-1 text-gray-700">07.00 - 14.00</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/6281111112207?text=Halo%20Admin,%20saya%20ingin%20membuat%20janji%20konsultasi%20dengan%20drg.%20Agam,%20Sp.PM%20di%20RS%20Juanda%20Kuningan"
+               target="_blank"
+               class="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-brand-green text-white font-semibold hover:bg-green-700 transition">
+              <i class="fab fa-whatsapp"></i> Buat Janji Konsultasi
+            </a>
+          </div>
+        </div>
+
+        <!-- KARTU 2: RS Mitra Plumbon Cirebon -->
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+          <div class="relative">
+            <img src="assets/rs-mitra-plumbon-agam-sppm.jpeg" alt="RS Mitra Plumbon Cirebon" class="w-full h-48 object-cover">
+            <div class="absolute top-3 left-3 bg-white/90 text-xs font-semibold px-3 py-1 rounded-full text-gray-800">
+              BPJS • Asuransi • Umum
+            </div>
+          </div>
+          <div id="rs-mitra-plumbon-cirebon" class="p-5">
+            <h3 class="text-lg font-bold text-gray-900 mb-3">RS Mitra Plumbon Cirebon</h3>
+
+            <div class="space-y-3 mb-4">
+              <div class="flex gap-3">
+                <i class="fas fa-map-marker-alt text-brand-green mt-1"></i>
+                <div class="text-sm text-gray-600">
+                  Jl. Raya Plumbon - Palimanan No.11, Gombang, Kec. Plumbon, Kab. Cirebon, Jawa Barat 45151
+                  <a href="https://maps.google.com/?q=RS+Mitra+Plumbon+Cirebon" target="_blank" class="text-brand-green font-semibold ml-1 hover:underline">
+                    Lihat Peta <i class="fas fa-external-link-alt text-xs"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-3 text-sm">
+                <a href="https://wa.me/628882268222" target="_blank" class="inline-flex items-center gap-1 text-brand-green hover:underline">
+                  <i class="fab fa-whatsapp"></i> 0888-2268-222
+                </a>
+                <a href="https://mitraplumbon.com" target="_blank" class="inline-flex items-center gap-1 text-brand-green hover:underline">
+                  <i class="fas fa-globe"></i> Website
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-gray-50 rounded-xl p-4 mb-4 border border-gray-100">
+              <div class="text-xs font-bold text-gray-700 mb-3 flex items-center gap-2">
+                <i class="far fa-clock"></i> JADWAL PRAKTIK
+              </div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-sm font-semibold text-gray-800">Rabu</span>
+                <span class="text-xs bg-white border border-gray-200 rounded-full px-3 py-1 text-gray-700">17.00 - 19.00</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-800">Sabtu</span>
+                <span class="text-xs bg-white border border-gray-200 rounded-full px-3 py-1 text-gray-700">17.00 - 19.00</span>
+              </div>
+            </div>
+
+            <a href="https://wa.me/628882268222?text=Halo%20Admin,%20saya%20ingin%20membuat%20janji%20konsultasi%20dengan%20drg.%20Agam,%20Sp.PM%20di%20RS%20Mitra%20Plumbon%20Cirebon"
+               target="_blank"
+               class="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-brand-green text-white font-semibold hover:bg-green-700 transition">
+              <i class="fab fa-whatsapp"></i> Buat Janji Konsultasi
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TELEMEDICINE ================= -->
+  <section id="teledentistry" class="bg-gray-900 text-white">
+    <div class="px-4 py-12">
+      <h3 class="text-header text-center mb-1">Konsultasi Telemedicine</h3>
+      <p class="text-gray-300 text-center mb-6">Konsultasi jarak jauh via online.</p>
+
+      <div class="text-xs font-bold text-center mb-3 flex items-center justify-center gap-2">
+        <i class="far fa-clock"></i> JADWAL
+      </div>
+
+      <div class="flex items-center justify-center gap-3 mb-2">
+        <span class="text-lg font-semibold">Senin & Selasa</span>
+        <span class="text-sm bg-gray-200 text-gray-900 rounded-full px-3 py-1 font-semibold">10.30 - 13.00</span>
+      </div>
+      <div class="flex items-center justify-center gap-3 mb-6">
+        <span class="text-lg font-semibold">Kamis & Jumat</span>
+        <span class="text-sm bg-gray-200 text-gray-900 rounded-full px-3 py-1 font-semibold">14.30 - 16.30</span>
+      </div>
+
+      <div class="flex justify-center">
+        <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0FvCB9IULuXE-yOzcKuKFIiSzZQ1KjNWw6B7uFfmjYj_QbA21865xkGoXC8_L8YhaBe6R2QP6i"
+           target="_blank"
+           class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand-accent text-white font-semibold hover:bg-amber-600 transition">
+          <i class="fas fa-calendar-plus"></i> Buat janji sekarang
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TENTANG DOKTER ================= -->
+  <section id="tentang" class="bg-gray-50">
+    <div class="px-4 py-12 animate-fade-up delay-3">
+      <div class="text-xs font-semibold text-brand-green uppercase tracking-wide mb-2">Tentang</div>
+      <h2 class="text-title text-gray-900 mb-2">Di balik layanan dan <span class="text-brand-green">kredensial</span></h2>
+      <p class="text-gray-600 mb-6">Dokter. Gigi. Mulut.</p>
+
+      <div class="flex flex-col md:flex-row gap-6 items-start">
+        <div class="md:w-1/2">
+          <img src="assets/praktek-drg-agam-sppm.jpeg" alt="drg. Agam Ferry Erwana, Sp.PM sedang memeriksa pasien di RS Juanda Kuningan" class="w-full rounded-2xl shadow-md object-cover" loading="lazy" width="800" height="800">
+        </div>
+        <div class="md:w-1/2">
+          <p class="text-gray-800 leading-relaxed mb-4">
+            Saya percaya pasien perlu dan berhak memahami kondisi kesehatannya sendiri. Karena itu, setiap pemeriksaan perlu penjelasan yang menyeluruh, diagnosis yang dikomunikasikan dengan jelas, serta pilihan rencana perawatan yang dapat dipahami.
+          </p>
+          <p class="text-sm text-gray-600 leading-relaxed mb-5">
+            Pengalaman klinis saya terutama mencakup penatalaksanaan manifestasi penyakit sistemik di rongga mulut, termasuk kondisi autoimun dan perubahan fisiologis yang berkaitan dengan penuaan.
+          </p>
+          <a href="../tentang/tentang-dokter.html" target="_blank"
+             class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-green text-white font-semibold hover:bg-green-700 transition">
+            <i class="fas fa-user-md text-sm"></i> Lihat kredensial dokter
+            <i class="fa-solid fa-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ARTIKEL PREVIEW ================= -->
+  <section id="artikel" class="bg-gray-50">
+    <div class="px-4 py-12">
+      <div class="text-xs font-semibold text-brand-green uppercase tracking-wide mb-2">Artikel Terbaru</div>
+      <h2 class="text-title text-gray-900 mb-2">Edukasi <span class="text-brand-green">kesehatan mulut</span></h2>
+      <p class="text-gray-600 mb-6">Pahami keluhan Anda sebelum berkonsultasi. Dikurasi oleh Spesialis Penyakit Mulut kompeten di bidangnya.</p>
+
+      <div class="grid md:grid-cols-2 gap-4">
+        <!-- Featured -->
+        <a href="artikel/mulut-kering-diabetes.html" class="block bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-gray-100">
+          <img src="assets/artikel-mulut-kering-diabetes.jpg" alt="Komplikasi Mulut Kering pada Pasien Diabetes" class="w-full h-48 object-cover" loading="lazy">
+          <div class="p-4">
+            <h3 class="font-bold text-gray-900 mb-2">Komplikasi Mulut Kering pada Pasien Diabetes</h3>
+            <span class="inline-flex items-center gap-1 text-brand-green font-semibold text-sm">
+              Baca Artikel <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- Compact list -->
+        <div class="space-y-3">
+          <a href="artikel/sariawan-biasa-vs-kanker-mulut.html" class="flex items-center gap-3 bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition border border-gray-100">
+            <img src="assets/artikel-sariawan-kanker.jpg" alt="Sariawan Biasa vs Kanker Mulut" class="w-14 h-14 rounded-lg object-cover shrink-0" loading="lazy">
+            <span class="flex-1 text-sm font-semibold text-gray-800">Sariawan Biasa vs Kanker Mulut: Kenali Bedanya Sebelum Terlambat</span>
+            <i class="fa-solid fa-chevron-right text-gray-400 text-xs"></i>
+          </a>
+
+          <a href="artikel/manifestasi-oral-kemoterapi.html" class="flex items-center gap-3 bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition border border-gray-100">
+            <img src="assets/artikel-kemoterapi-oral.jpg" alt="Manifestasi Oral pada Pasien Kemoterapi" class="w-14 h-14 rounded-lg object-cover shrink-0" loading="lazy">
+            <span class="flex-1 text-sm font-semibold text-gray-800">Manifestasi Oral pada Pasien Kemoterapi: Panduan Lengkap</span>
+            <i class="fa-solid fa-chevron-right text-gray-400 text-xs"></i>
+          </a>
+
+          <a href="/artikel/red-flag-kanker-mulut.html" class="flex items-center gap-3 bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition border border-gray-100">
+            <img src="assets/artikel-red-flag-kanker.JPG" alt="Red Flag Rongga Mulut" class="w-14 h-14 rounded-lg object-cover shrink-0" loading="lazy">
+            <span class="flex-1 text-sm font-semibold text-gray-800">Red Flag Rongga Mulut: 7 Tanda yang Harus Dicurigai Kanker</span>
+            <i class="fa-solid fa-chevron-right text-gray-400 text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="text-center mt-6">
+        <a href="artikel/index-artikel.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-gray-300 text-gray-800 font-semibold hover:bg-gray-100 transition">
+          Lihat Semua Artikel <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EBOOK ================= -->
+  <section id="ebook" class="bg-gray-50">
+    <div class="px-4 py-12 animate-fade-up delay-3">
+      <div class="text-xs font-semibold text-brand-green uppercase tracking-wide mb-2">E-book Digital</div>
+      <h2 class="text-title text-gray-900 mb-2">Bacaan ringan <span class="text-brand-green">sarat manfaat</span></h2>
+      <p class="text-gray-600 mb-6">Ebook dengan topik kesehatan gigi dan mulut populer langsung dari narasumber dokter gigi berpengalaman dan kompeten.</p>
+
+      <div class="h-scroll flex gap-4 overflow-x-auto pb-3 snap-x snap-mandatory">
+        <!-- Ebook 1 -->
+        <div class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+          <img src="https://static.desty.app/desty-store/dentabook/product/ff770e21910d4f798614921854f51adc" alt="Mitos Fakta Kesehatan Gigi" class="w-full h-40 object-cover" loading="lazy">
+          <div class="p-4">
+            <h3 class="font-bold text-gray-900 mb-1 text-sm">Mitos Fakta Kesehatan Gigi</h3>
+            <p class="text-xs text-gray-600 mb-3">Meluruskan mitos populer seputar kesehatan gigi & mulut.</p>
+            <button class="w-full flex items-center justify-center gap-2 py-2 rounded-lg bg-brand-green text-white text-sm font-semibold hover:bg-green-700 transition"
+                    onclick="openModal('Mitos Fakta Kesehatan Gigi', 'Meluruskan mitos populer seputar kesehatan gigi & mulut yang sering menyesatkan.')">
+              <i class="fa-solid fa-cart-shopping"></i> Beli
+            </button>
+          </div>
+        </div>
+
+        <!-- Ebook 2 -->
+        <div class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+          <img src="https://static.desty.app/desty-store/dentabook/product/f05eb5eff0894b439f59934db1c9e7c8" alt="28 Pertanyaan Yang Gak Bisa Dijawab Dokter Gigi" class="w-full h-40 object-cover" loading="lazy">
+          <div class="p-4">
+            <h3 class="font-bold text-gray-900 mb-1 text-sm">28 Pertanyaan Yang Gak Bisa..</h3>
+            <p class="text-xs text-gray-600 mb-3">Jawaban jujur atas pertanyaan pasien yang sering terlewat.</p>
+            <button class="w-full flex items-center justify-center gap-2 py-2 rounded-lg bg-brand-green text-white text-sm font-semibold hover:bg-green-700 transition"
+                    onclick="openModal('28 Pertanyaan Yang Gak Bisa Dijawab Dokter Gigi', 'Jawaban jujur dan lugas atas pertanyaan pasien yang sering terlewat atau sulit dijawab.')">
+              <i class="fa-solid fa-cart-shopping"></i> Beli
+            </button>
+          </div>
+        </div>
+
+        <!-- Ebook 3 -->
+        <div class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+          <img src="https://static.desty.app/desty-store/dentabook/product/80513bfef77a4492959cc3ae66f30337" alt="Kesehatan Gigi Ibu Hamil" class="w-full h-40 object-cover" loading="lazy">
+          <div class="p-4">
+            <h3 class="font-bold text-gray-900 mb-1 text-sm">Kesehatan Gigi Ibu Hamil</h3>
+            <p class="text-xs text-gray-600 mb-3">Informasi penting perawatan gigi dan mulut saat kehamilan.</p>
+            <button class="w-full flex items-center justify-center gap-2 py-2 rounded-lg bg-brand-green text-white text-sm font-semibold hover:bg-green-700 transition"
+                    onclick="openModal('Kesehatan Gigi Mulut Pada Masa Kehamilan', 'Informasi penting dan aman seputar perawatan gigi dan mulut saat masa kehamilan.')">
+              <i class="fa-solid fa-cart-shopping"></i> Beli
+            </button>
+          </div>
+        </div>
+
+        <!-- Ebook 4 -->
+        <div class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+          <img src="https://static.desty.app/desty-store/dentabook/product/7982c621ea5a40fcae85be5bf621d52a" alt="4 Tepat 5 Sempurna" class="w-full h-40 object-cover" loading="lazy">
+          <div class="p-4">
+            <h3 class="font-bold text-gray-900 mb-1 text-sm">4 Tepat 5 Sempurna</h3>
+            <p class="text-xs text-gray-600 mb-3">Panduan langkah demi langkah menyikat gigi yang benar.</p>
+            <button class="w-full flex items-center justify-center gap-2 py-2 rounded-lg bg-brand-green text-white text-sm font-semibold hover:bg-green-700 transition"
+                    onclick="openModal('4 Tepat 5 Sempurna', 'Panduan visual langkah demi langkah menyikat gigi yang benar dan efektif.')">
+              <i class="fa-solid fa-cart-shopping"></i> Beli
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-6">
+        <a href="https://desty.store/dentabook" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-gray-300 text-gray-800 font-semibold hover:bg-gray-100 transition">
+          Lihat E-book Lainnya <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BOTTOM NAV ================= -->
+  <nav class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-gray-200 flex items-center justify-around px-2 py-2 shadow-lg max-w-4xl mx-auto">
+    <a href="#" class="flex flex-col items-center gap-0.5 text-brand-green text-xs font-semibold">
+      <i class="fa-solid fa-house text-lg"></i>
+      <span>Beranda</span>
+    </a>
+    <a href="#layanan" class="flex flex-col items-center gap-0.5 text-gray-500 text-xs">
+      <i class="fa-solid fa-tooth text-lg"></i>
+      <span>Layanan</span>
+    </a>
+    <a href="https://wa.me/6287897772642" target="_blank" class="flex items-center justify-center w-12 h-12 rounded-full bg-brand-green text-white text-xl shadow-md -mt-6">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="artikel/index-artikel.html" class="flex flex-col items-center gap-0.5 text-gray-500 text-xs">
+      <i class="fa-solid fa-newspaper text-lg"></i>
+      <span>Artikel</span>
+    </a>
+    <a href="mailto:doktergigigaul@gmail.com" class="flex flex-col items-center gap-0.5 text-gray-500 text-xs">
+      <i class="fa-solid fa-envelope text-lg"></i>
+      <span>Kontak</span>
+    </a>
+  </nav>
+
+  <!-- ================= MODAL EBOOK ================= -->
+  <div class="fixed inset-0 z-[60] bg-black/60 hidden items-center justify-center p-4" id="ebookModal">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 relative text-center">
+      <button class="absolute top-3 right-3 text-gray-400 hover:text-gray-700" onclick="closeModal()">
+        <i class="fa-solid fa-xmark text-xl"></i>
+      </button>
+      <div class="w-14 h-14 mx-auto rounded-full bg-brand-green/10 text-brand-green flex items-center justify-center text-2xl mb-3">
+        <i class="fa-solid fa-book-open"></i>
+      </div>
+      <h3 id="modalTitle" class="text-lg font-bold text-gray-900 mb-2">Judul Ebook</h3>
+      <p id="modalDesc" class="text-sm text-gray-600 mb-4">Deskripsi ebook.</p>
+      <span class="inline-block text-xs font-semibold text-brand-green bg-brand-green/10 px-3 py-1 rounded-full mb-4">Beli di Webstore</span>
+      <a href="https://desty.store/dentabook/products" id="modalLink" target="_blank"
+         class="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-brand-green text-white font-semibold hover:bg-green-700 transition">
+        <i class="fa-solid fa-cart-shopping"></i> Lanjut ke Pembayaran
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  // ---- Modal Ebook ----
+  function openModal(title, desc) {
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalDesc').textContent = desc;
+    const modal = document.getElementById('ebookModal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+  }
+  function closeModal() {
+    const modal = document.getElementById('ebookModal');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+  }
+
+  // ---- Testimonial Slider ----
+  (function () {
+    const track = document.getElementById('testimonialTrack');
+    const dotsContainer = document.getElementById('testimonialDots');
+    const slides = track ? track.children : [];
+    let current = 0;
+    let autoTimer;
+
+    function renderDots() {
+      if (!dotsContainer) return;
+      dotsContainer.innerHTML = '';
+      for (let i = 0; i < slides.length; i++) {
+        const dot = document.createElement('button');
+        dot.className = 'w-2 h-2 rounded-full transition ' + (i === current ? 'bg-brand-accent w-4' : 'bg-white/30');
+        dot.setAttribute('aria-label', 'Slide ' + (i + 1));
+        dot.addEventListener('click', () => goTo(i));
+        dotsContainer.appendChild(dot);
+      }
+    }
+
+    function goTo(index) {
+      current = (index + slides.length) % slides.length;
+      track.style.transform = `translateX(-${current * 100}%)`;
+      renderDots();
+      resetAuto();
+    }
+
+    function resetAuto() {
+      clearInterval(autoTimer);
+      autoTimer = setInterval(() => goTo(current + 1), 5000);
+    }
+
+    if (slides.length) {
+      renderDots();
+      resetAuto();
+    }
+  })();
+</script>
+
+</body>
+</html>
